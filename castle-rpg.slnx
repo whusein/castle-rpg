@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="CastleRPG.Runtime.csproj" />
+  <Project Path="CastleRPG.Editor.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="CastleRPG.Editor.Bootstrap.csproj" />
+</Solution>
