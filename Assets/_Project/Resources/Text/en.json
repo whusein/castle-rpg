@@ -1,0 +1,18 @@
+{
+  "entries": [
+    { "key": "ui.title", "value": "Castle RPG" },
+    { "key": "ui.start", "value": "Start" },
+    { "key": "ui.quality.low", "value": "Low quality" },
+    { "key": "ui.quality.high", "value": "High quality" },
+    { "key": "castle.stage.ruin", "value": "The Ruin" },
+    { "key": "castle.stage.ruin.announce", "value": "Only wind lives here. For now." },
+    { "key": "char.hero.name", "value": "Hero" },
+    { "key": "recruit.smith.name", "value": "Smith" },
+    { "key": "facility.forge.name", "value": "Forge" },
+    { "key": "facility.forge.desc", "value": "Repairs and upgrades gear." },
+    { "key": "item.iron_ore.name", "value": "Iron Ore" },
+    { "key": "item.iron_ore.desc", "value": "Rough ore from the old mine." },
+    { "key": "dungeon.old_cellar.name", "value": "Old Cellar" },
+    { "key": "dungeon.old_cellar.desc", "value": "Damp stairs below the castle." }
+  ]
+}

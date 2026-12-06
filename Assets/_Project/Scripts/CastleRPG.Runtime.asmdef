@@ -1,0 +1,31 @@
+{
+    "name": "CastleRPG.Runtime",
+    "rootNamespace": "CastleRPG",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.Cinemachine"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "HAS_INPUTSYSTEM",
+        "HAS_CINEMACHINE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.7.0",
+            "define": "HAS_INPUTSYSTEM"
+        },
+        {
+            "name": "com.unity.cinemachine",
+            "expression": "3.0.0",
+            "define": "HAS_CINEMACHINE"
+        }
+    ],
+    "noEngineReferences": false
+}
